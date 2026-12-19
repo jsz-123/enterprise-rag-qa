@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDE / OS
+.idea/
+.DS_Store
+
+# 环境变量与密钥（参考 backend/app/.env.example）
+.env
+.env.*
+!.env.example
+backend/app/.env
